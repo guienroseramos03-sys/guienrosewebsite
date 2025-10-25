@@ -1,0 +1,137 @@
+body{
+    font-family: arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: lightpink;
+}
+.members-info {
+  text-align: center;
+  padding: 60px 30px;
+  border-radius: 25px;
+  background-color: #ffc8d0; 
+  color: #222;
+}
+
+.members-info h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.members-info ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.members-info li {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.members-info li:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.members-info img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 3px solid #f48fb1; /* soft pink border */
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.members-info li:hover img {
+  transform: scale(1.03);
+  border-color: #ff4d8c;
+}
+
+.members-info h5 {
+  font-size: 19px;
+  font-weight: bold;
+  color: #111;
+  margin-top: 15px;
+}
+
+.members-info p {
+  font-size: 15px;
+  color: #555;
+  margin: 4px 0;
+  font-family: 'Open Sans', sans-serif;
+}
+
+
+.blackpink {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #555;
+  margin: 40px auto; 
+  max-width: 600px;
+  text-align: center;
+  padding: 20px;
+}
+
+
+.blackpink p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background-color: #f7f7f7;
+  border-radius: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.blackpink img {
+  width: 200%;
+  height: 200%;
+  max-width: 400px; 
+  height: auto;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+header{
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1{
+    margin: 0;
+    text-align: center;
+    padding: 0;
+}
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li{
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+}
